@@ -1,0 +1,7 @@
+rea ditem 1,item 2 ,item 3
+bill=item 1+item 2+item 3
+print bill
+if bill>50 the give 20% discund else no discund
+print revsied bill
+add coupon system
+if 
